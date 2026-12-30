@@ -1,9 +1,6 @@
-# Hi, I'm Ioannis 👋
+# Hi👋
 
-🎓 Computer Science Student at Southern New Hampshire University (SNHU)
-
-🛡️ Interested in Cybersecurity, Information Technology, Networking, and Cloud Security
-
+🛡️ 
 ## Technical Skills
 - Python
 - JavaScript
@@ -30,8 +27,6 @@ I'm working toward an entry-level opportunity in:
 - IT Support
 - SOC / Security Operations
 - Software & Technology
-
-I'm especially interested in opportunities where I can combine my Computer Science education, technical skills, and military experience.
 
 <!---
 gsrhead/gsrhead is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
